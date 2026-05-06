@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Authentication App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen font-sans text-gray-800 flex items-center justify-center">
+    <div class="container mx-auto p-4 max-w-md py-10">
+        <!-- Global Notifications (Success/Error Messages) -->
+        <div id="notification-area" class="mb-4 hidden">
+        </div>
+
+        <div class="bg-white shadow-lg rounded-xl p-8 border border-gray-100">
+            <h2 class="text-3xl font-extrabold mb-6 text-center text-gray-800">Create Account</h2>
+            <form action="login.html" id="registration-form">
+                <div class="mb-4">
+                    <label class="block text-gray-600 text-sm font-semibold mb-2" for="reg-username">Username</label>
+                    <input class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-200 transition duration-200" id="reg-username" type="text" placeholder="doejohn" required>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-600 text-sm font-semibold mb-2" for="reg-email">Email</label>
+                    <input class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-200 transition duration-200" id="reg-email" type="email" placeholder="user.email@domain.com" required>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-600 text-sm font-semibold mb-2" for="reg-password">Password</label>
+                    <input class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-200 transition duration-200" id="reg-password" type="password" placeholder="********" required>
+                </div>
+                <div class="mb-6">
+                    <label class="block text-gray-600 text-sm font-semibold mb-2" for="reg-role">Role</label>
+                    <select class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-200 transition duration-200 appearance-none" id="reg-role">
+                        <option value="USER">USER</option>
+                        <option value="ADMIN">ADMIN</option>
+                    </select>
+                </div>
+                <div class="flex items-center justify-between">
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg focus:outline-none focus:shadow-outline transition duration-200 shadow-md" type="submit">
+                        Register
+                    </button>
+                </div>
+                <div class="mt-6 text-center">
+                    <p class="text-gray-600 text-sm">
+                        Already have an account? 
+                        <a href="login.html" class="font-bold text-blue-600 hover:text-blue-800 hover:underline transition duration-200">
+                            Login
+                        </a>
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
